@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <body>
+   <div class="container-fluid">
+    <div class="row">
+      <div class="col-sm-12 outter ">
+       <div class="row ">
+        <div class="col-sm-12 d-flex mt-4   hdd">
+          <input type="text "  id="text" placeholder="Search the City">
+          <button class=" " onclick="search()"> <i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        
+       </div>
+       <div class="row">
+          <div class="col-sm-12 text-center">
+            <img src="image/weather.png" class="hgd" alt="">
+            <h1 class="text-light " id="temp">---°C</h1>
+            <h2 class="text-light mt-3" id="city">City</h2>
+          </div>
+        </div>
+        <div class="row mt-4 text-light ">
+          <div class="col-sm-12 d-flex hajd ">
+            <div class="cola">
+         <i class="fa-solid fa-water fs-1 mt-2" style="color: #fbfcfe;"></i> 
+         <span class="fs-2" id="humidity">----%</span>
+         <p class="text-end">Humidity</p>
+         </div>
+         <div class="div">
+            <i class="fa-solid fa-wind fs-1 mt-2" style="color: #f7f7f8;"></i> <span class="fs-2" id="wind">---km/h</span>
+            <p class="text-end"> Wind Speed</p>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+   </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

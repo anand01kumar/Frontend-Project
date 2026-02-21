@@ -1,0 +1,40 @@
+body{
+
+    background: #020024;
+background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 43%, rgba(0, 212, 255, 1) 100%);
+}
+.row {
+    height: 80vh;
+    width: 35%;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 1px 5px 15px 5px rgba(0, 0, 0, 0.2);
+    background-color: aqua;
+}
+.col-sm-12 input{
+    font-size: 20px;
+    border-radius: 10px;
+ 
+  
+}
+#list-item{
+    list-style-type:none;
+    padding: 0;
+    
+}
+#list-item>li{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 10px;
+    border-radius: 5px;
+    background-color: tomato;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+#list-item >li >button{
+    background-color:transparent;
+    
+    border: none;
+}
